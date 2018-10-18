@@ -1,0 +1,1 @@
+![react-redux](https://drive.google.com/file/d/1--nds-IHbbsqBJUrrDHIe1k2LBAmOVAl/view?usp=sharing)
